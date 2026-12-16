@@ -26,9 +26,9 @@ It was built for the _Databases and Big Data_ module at Gisma University of Appl
 
 ## How to run
 
-1. Open `sql/01_schema_and_data.sql` in DBeaver (or another MariaDB client) and run it as a script (Alt+X).
+1. Open `SQL/01_schema_and_data.sql` in DBeaver (or another MariaDB client) and run it as a script (Alt+X).
    It creates the database `resto`, all tables, the trigger and the sample data.
-2. Open `sql/02_queries.sql` and run it (Alt+X), or run single queries with Ctrl+Enter.
+2. Open `SQL/02_queries.sql` and run it (Alt+X), or run single queries with Ctrl+Enter.
 
 Tested on Windows with MariaDB and DBeaver.
 
@@ -38,7 +38,7 @@ Tested on Windows with MariaDB and DBeaver.
 - INSERT, UPDATE and DELETE, including referential-integrity and UNIQUE error demos
 - Aggregations: COUNT, SUM, MAX, GROUP BY, HAVING
 - JOINs: INNER, LEFT, RIGHT, FULL (with UNION), a 3-table join and a self join
-- Subquery, NOT EXISTS, CASE, a VIEW, an INDEX, a stored procedure and the trigger test
+- Subquery, NOT EXISTS, CASE, an INDEX, a stored procedure and the trigger test
 
 ## Repository structure
 
@@ -46,7 +46,7 @@ Tested on Windows with MariaDB and DBeaver.
 RestoDB/
 ├── README.md
 ├── RestoDB_Report.pdf
-├── sql/
+├── SQL/
 │   ├── 01_schema_and_data.sql
 │   └── 02_queries.sql
 ├── ERD/
