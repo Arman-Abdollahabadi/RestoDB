@@ -3,8 +3,7 @@
 A MariaDB database for a restaurant. It manages customers, staff, dining tables, the menu, orders and payments.
 It was built for the _Databases and Big Data_ module at Gisma University of Applied Sciences.
 
-- **Video demonstration:** _add link_
-- **Project report:** `RestoDB_Report.pdf`
+- **Video demonstration:** 
 
 ## ERD
 
@@ -45,7 +44,6 @@ Tested on Windows with MariaDB and DBeaver.
 ```
 RestoDB/
 ├── README.md
-├── RestoDB_Report.pdf
 ├── SQL/
 │   ├── 01_schema_and_data.sql
 │   └── 02_queries.sql
