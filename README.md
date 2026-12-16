@@ -8,7 +8,7 @@ It was built for the _Databases and Big Data_ module at Gisma University of Appl
 
 ## ERD
 
-![ERD](ERD/RestoDB_ERD.png)
+![ERD](ERD/RestoDB_ERD.drawio.png)
 
 ## Database design
 
