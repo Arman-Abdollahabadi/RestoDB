@@ -3,8 +3,7 @@
 A MariaDB database for a restaurant. It manages customers, staff, dining tables, the menu, orders and payments.
 It was built for the _Databases and Big Data_ module at Gisma University of Applied Sciences.
 
-- **Video demonstration:** 
-
+- **Video demonstration:** https://youtu.be/k0b535D8NmU
 ## ERD
 
 ![ERD](ERD/RestoDB_ERD.drawio.png)
